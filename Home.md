@@ -34,3 +34,4 @@ D.h.
 * discord bot update gruppenstatus
 * requests werden auf leagues abgefragt (* potentiell )
 * gilden spezifisch
+* requirement checkliste für invite festgelegt durch party leader/creator (character level, ascendency, ...)
