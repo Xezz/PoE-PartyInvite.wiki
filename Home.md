@@ -28,3 +28,9 @@ D.h.
 
 ## Zukunftsmusik
 * inv {keyword}: evtl einladen für exp party
+* discord chat gruppen erstellen
+* discord gruppen in poe joinen
+* discord bot gruppen verwaltung
+* discord bot update gruppenstatus
+* requests werden auf leagues abgefragt (* potentiell )
+* gilden spezifisch
