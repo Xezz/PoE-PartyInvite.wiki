@@ -23,6 +23,7 @@ D.h.
 ** Möglichkeit anhand der History white oder blacklilsten
 * Black und Whitelisten per manueller eingabe von user/accountname (*accountname ist wahrscheinlich nicht möglich)
 * Confirmation Box für Party invite
+* Evtl. party erstellen mit pub/priv
 
 
 ** Zukunftsmusik
