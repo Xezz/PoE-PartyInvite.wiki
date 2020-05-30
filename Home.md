@@ -25,6 +25,8 @@ D.h.
 * Confirmation Box für Party invite
 * Evtl. party erstellen mit pub/priv
 
+## Randbedingungen
+Was ist mit party join/leave ohne zukunfstmusik
 
 ## Zukunftsmusik
 * inv {keyword}: evtl einladen für exp party
