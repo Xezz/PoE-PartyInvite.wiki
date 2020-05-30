@@ -8,7 +8,7 @@ wünschenwest wäre es wenn man nur leute aus der selben Liga und oder der selbe
 Noch besser wäre es wenn man dies spezifizieren könnte (hc vs sc)
 
 Das Tool zur Einladung, soll nur dann ausgeführt werden, wenn der POE client das aktuell aktive Fenster ist
-Es soll sich an die regeln von GGG halten wenn es um automatisierung geht.
+Es soll sich an alle Regeln von GGG (TOS) halten, insbesondere "single action per key stroke" und niemals in die Richtung von botting gehen.
 Alle requests sind mit "!" prefixed
 ## Wünschenswert
 * nur eine "Server Aktion" pro request darf durchgeführt werden.
