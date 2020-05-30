@@ -2,7 +2,7 @@ Warum wollen wir automatisch Leute in die Party einladen!!ölf-eins-eins
 
 Public Party boards waren nicht verfügbar
 
-wir wollen Leute automatische einladen, wenn ein bestimmtes **keyword** im chat eingegeben wird
+wir wollen Spieler automatische einladen, wenn ein bestimmtes **keyword** im chat eingegeben wird
 
 wünschenwest wäre es wenn man nur leute aus der selben Liga und oder der selben gilde einladen könnte
 Noch besser wäre es wenn man dies spezifizieren könnte (hc vs sc)
