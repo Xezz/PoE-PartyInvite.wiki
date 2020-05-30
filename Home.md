@@ -28,6 +28,7 @@ D.h.
 ## Randbedingungen
 * Was ist mit party join/leave
 * Kann man das tracken
+* gibt es einen / command für party invite/accept (analog trade)
 
 
 ## Zukunftsmusik
