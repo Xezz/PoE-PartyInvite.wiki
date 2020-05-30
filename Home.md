@@ -22,7 +22,7 @@ D.h.
 ** History der anfragen
 ** Möglichkeit anhand der History white oder blacklilsten
 * Black und Whitelisten per manueller eingabe von user/accountname (*accountname ist wahrscheinlich nicht möglich)
-
+* Confirmation Box für Party invite
 
 
 ** Zukunftsmusik
