@@ -26,7 +26,9 @@ D.h.
 * Evtl. party erstellen mit pub/priv
 
 ## Randbedingungen
-Was ist mit party join/leave ohne zukunfstmusik
+* Was ist mit party join/leave
+* Kann man das tracken
+
 
 ## Zukunftsmusik
 * inv {keyword}: evtl einladen für exp party
