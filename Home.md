@@ -1,0 +1,29 @@
+Warum wollen wir automatisch Leute in die Party einladen!!ölf-eins-eins
+
+Public Party boards waren nicht verfügbar
+
+wir wollen Leute automatische einladen, wenn ein bestimmtes **keyword** im chat eingegeben wird
+
+wünschenwest wäre es wenn man nur leute aus der selben Liga und oder der selben gilde einladen könnte
+Noch besser wäre es wenn man dies spezifizieren könnte (hc vs sc)
+
+Das Tool zur Einladung, soll nur dann ausgeführt werden, wenn der POE client das aktuell aktive Fenster ist
+Es soll sich an die regeln von GGG halten wenn es um automatisierung geht.
+Alle requests sind mit "!" prefixed
+D.h.
+* nur eine "Server Aktion" pro request darf durchgeführt werden.
+* Anfragen müssen gethrottled werden. Genauere Throttle Values werden definiert (spam filter)
+* Einstellbar ist, nur gilden und / oder league und / oder friendlist member können requesten
+* Blacklist ist wünschenswert
+* mögliche commandos:
+** inv: jeder der das tool laufen lässt invited (fehler anfällig)
+** inv {character name / account / nickname}: der spieler mit dem character name läd in die party ein (TODO: definiere char vs account)
+* Möglichkeit user anhand der anfragen zur Black oder Whitelist hinzuzufügen
+** History der anfragen
+** Möglichkeit anhand der History white oder blacklilsten
+* Black und Whitelisten per manueller eingabe von user/accountname (*accountname ist wahrscheinlich nicht möglich)
+
+
+
+** Zukunftsmusik
+** inv {keyword}: evtl einladen für exp party
