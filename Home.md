@@ -26,5 +26,5 @@ D.h.
 * Evtl. party erstellen mit pub/priv
 
 
-** Zukunftsmusik
-** inv {keyword}: evtl einladen für exp party
+## Zukunftsmusik
+* inv {keyword}: evtl einladen für exp party
