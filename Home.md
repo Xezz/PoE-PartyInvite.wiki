@@ -29,9 +29,9 @@ Alle requests sind mit "!" prefixed
 * Was ist mit party join/leave
 * Kann man das tracken
 * gibt es einen / command für party invite/accept (analog trade)
-> /invite <charactername> (sends party invite to character with specified name)
+> /invite {charactername} (sends party invite to character with specified name)
 
-> /kick <charactername> (kicks player from party with specified character name)
+> /kick {charactername} (kicks player from party with specified character name)
 
 > es gibt kein command für "accept" party invite
 
